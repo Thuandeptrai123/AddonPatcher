@@ -1,0 +1,6 @@
+@AddonPatcher_HostAddress = http://localhost:5003
+
+GET {{AddonPatcher_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
