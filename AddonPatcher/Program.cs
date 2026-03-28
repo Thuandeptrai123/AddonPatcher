@@ -34,7 +34,6 @@ namespace AddonPatcher
                 app.UseSwaggerUI();
             }
 
-            app.UseHttpsRedirection();
             app.UseCors("AllowAll");
 
             app.UseAuthorization();
